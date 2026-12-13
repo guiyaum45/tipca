@@ -26,7 +26,7 @@ function buildForm() {
         onChange: (v) => { values[si] = v; update(); }
       }));
     } else if (isToggle(s)) {
-      const grp = el("div", { className: "seg stack" + (s.calculation_items.length > 4 ? " big" : ""), id, role: "radiogroup" });
+      const grp = el("div", { className: "seg stack" + (s.calculation_items.length > 4 ? " large" : ""), id, role: "radiogroup" });
       grp.setAttribute("aria-labelledby", id + "l");
       sortedItems(s).forEach((it) => {
         const r = el("input", { type: "radio", name: id, value: it.i, checked: String(values[si]) === String(it.i) });
@@ -35,6 +35,8 @@ function buildForm() {
         grp.append(el("label", {}, r, el("span", {}, ico, it.heading.trim())));
       });
       field.append(grp, el("p", { className: "hint", id: id + "s" })); // sous-titre de l'option choisie
+    } else if (s.calculation_items.some((it) => it.subheading)) { // options avec sous-titres : fenêtre de choix
+      field.append(makePicker(s, si, id), el("p", { className: "hint", id: id + "s" }));
     } else {
       const sel = el("select", { id });
       sel.append(el("option", { value: "", textContent: "" }));

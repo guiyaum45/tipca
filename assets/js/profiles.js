@@ -42,7 +42,7 @@ function applyProfile(p) {
 let opener = null;
 const openDlg = (dlg, focus) => { if (dlg.hidden) opener = document.activeElement; dlg.hidden = false; focus.focus(); };
 const closeDlg = (dlg) => { dlg.hidden = true; if (opener && opener.isConnected) opener.focus(); };
-[$("save-dialog"), $("load-dialog")].forEach((dlg) => {
+[$("save-dialog"), $("load-dialog"), $("pick-dialog")].forEach((dlg) => {
   dlg.addEventListener("click", (e) => { if (e.target === dlg || e.target.hasAttribute("data-close")) closeDlg(dlg); });
 });
 
@@ -83,8 +83,8 @@ function openLoad() {
     pick.addEventListener("click", () => {
       applyProfile(all[n]);
       currentProfile = n; update(); closeDlg($("load-dialog"));
-	  if (matchMedia("(max-width: 820px)").matches) $("result").scrollIntoView({ behavior: "smooth", block: "start" }); // Bas de page
-	});
+      if (matchMedia("(max-width: 820px)").matches) $("result").scrollIntoView({ behavior: "smooth", block: "start" }); // téléphone : résultat sous le formulaire
+    });
     const del = el("button", { type: "button", className: "profile-del", title: "Supprimer" });
     del.innerHTML = TRASH;
     del.setAttribute("aria-label", "Supprimer le profil " + n);

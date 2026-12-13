@@ -32,7 +32,7 @@ fetch(COPYRIGHT_URL)
 document.addEventListener("keydown", (e) => {
   if (e.key !== "Escape") return;
   if (!panel.hidden) closeSettings();
-  else [$("save-dialog"), $("load-dialog")].forEach((dlg) => { if (!dlg.hidden) closeDlg(dlg); });
+  else [$("save-dialog"), $("load-dialog"), $("pick-dialog")].forEach((dlg) => { if (!dlg.hidden) closeDlg(dlg); });
 });
 
 if ("serviceWorker" in navigator) {
