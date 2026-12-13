@@ -539,7 +539,7 @@
         {
           "id": 605,
           "type": "selection",
-          "heading": "Y a-t-il une différence de température entre le réglage de la pression et l’environnement de conduite ?",
+          "heading": "Y a-t-il une différence de température entre l’environnement de conduite et le réglage de la pression ?",
           "heading_tag": "Informations sur la température",
           "operation": "add",
           "subheading": null,
@@ -547,43 +547,49 @@
           "calculation_items": [
             {
               "id": 2921,
-              "heading": "Non / Je ne sais pas",
-              "subheading": null,
+              "heading": "Non",
+              "subheading": "Non / Je ne sais pas",
               "coefficient": "0.00",
-              "sort_order": 10,
-              "is_default": 0
+              "sort_order": 20,
+              "is_default": 1,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M8.5 9a3.5 3.5 0 1 1 5.2 3c-1.1.7-1.7 1.3-1.7 2.5'/><circle cx='12' cy='18.7' r='1.2' fill='%23000' stroke='none'/></svg>"
             },
             {
               "id": 2922,
-              "heading": "La température de conduite est plus chaude",
-              "subheading": null,
+              "heading": "Plus chaude",
+              "subheading": "La température de conduite est plus chaude",
               "coefficient": "0.00",
-              "sort_order": 20,
-              "is_default": 0
+              "sort_order": 10,
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V6.5' stroke-width='2.6'/></g><g opacity='.55' stroke-width='1.7'><circle cx='18' cy='6' r='3' fill='%23000'/><path d='M18 .6v1.2M18 10.2v1.2M12.6 6h1.2M22.2 6h1.2M14.2 2.2l.9.9M20.9 8.9l.9.9M21.8 2.2l-.9.9M15.1 8.9l-.9.9'/></g></svg>"
             },
             {
               "id": 2923,
-              "heading": "La température de conduite est plus froide d’environ 10 °C (18 °F)",
-              "subheading": null,
+              "heading": "-10 °C",
+              "subheading": "La température de conduite est plus froide d’environ 10 °C",
               "coefficient": "-0.10",
               "sort_order": 30,
-              "is_default": 0
+              "is_default": 0,
+			   "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V10.4' stroke-width='2.6'/></g><g opacity='.6' stroke-width='1.7'><path d='M13.40 6.00L22.60 6.00M15.70 2.02L20.30 9.98M20.30 2.02L15.70 9.98'/></g></svg>"
             },
             {
               "id": 2924,
-              "heading": "La température de conduite est plus froide d’environ 20 °C (36 °F)",
-              "subheading": null,
+              "heading": "-20 °C",
+              "subheading": "La température de conduite est plus froide d’environ 20 °C",
               "coefficient": "-0.16",
               "sort_order": 40,
-              "is_default": 0
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V13.6' stroke-width='2.6'/></g><g opacity='.6' stroke-width='1.7'><path d='M13.40 6.00L22.60 6.00M15.70 2.02L20.30 9.98M20.30 2.02L15.70 9.98'/></g></svg>"
+ 
             },
             {
               "id": 2925,
-              "heading": "La température de conduite est plus froide d’environ 30 °C (54 °F)",
-              "subheading": null,
+              "heading": "-30 °C",
+              "subheading": "La température de conduite est plus froide d’environ 30 °C",
               "coefficient": "-0.20",
               "sort_order": 50,
-              "is_default": 0
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V17.6' stroke-width='2.6'/></g><g opacity='.6' stroke-width='1.7'><path d='M13.40 6.00L22.60 6.00M15.70 2.02L20.30 9.98M20.30 2.02L15.70 9.98'/></g></svg>"
             }
           ]
         }
@@ -1067,7 +1073,7 @@
         {
           "id": 584,
           "type": "selection",
-          "heading": "Y a-t-il une différence de température entre le réglage de la pression et l’environnement de conduite ?",
+          "heading": "Y a-t-il une différence de température entre l’environnement de conduite et le réglage de la pression ?",
           "heading_tag": "Informations sur la température",
           "operation": "add",
           "subheading": null,
@@ -1075,43 +1081,48 @@
           "calculation_items": [
             {
               "id": 2821,
-              "heading": "Non / Je ne sais pas",
-              "subheading": null,
+              "heading": "Non",
+              "subheading": "Non / Je ne sais pas",
               "coefficient": "0.00",
-              "sort_order": 10,
-              "is_default": 0
+              "sort_order": 20,
+              "is_default": 1,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M8.5 9a3.5 3.5 0 1 1 5.2 3c-1.1.7-1.7 1.3-1.7 2.5'/><circle cx='12' cy='18.7' r='1.2' fill='%23000' stroke='none'/></svg>"
             },
             {
               "id": 2822,
-              "heading": "La température de conduite est plus chaude",
-              "subheading": null,
+              "heading": "Plus chaude",
+              "subheading": "La température de conduite est plus chaude",
               "coefficient": "0.00",
-              "sort_order": 20,
-              "is_default": 0
+              "sort_order": 10,
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V6.5' stroke-width='2.6'/></g><g opacity='.55' stroke-width='1.7'><circle cx='18' cy='6' r='3' fill='%23000'/><path d='M18 .6v1.2M18 10.2v1.2M12.6 6h1.2M22.2 6h1.2M14.2 2.2l.9.9M20.9 8.9l.9.9M21.8 2.2l-.9.9M15.1 8.9l-.9.9'/></g></svg>"
             },
             {
               "id": 2823,
-              "heading": "La température de conduite est plus froide d’environ 10 °C (18 °F)",
-              "subheading": null,
+              "heading": "-10 °C",
+              "subheading": "La température de conduite est plus froide d’environ 10 °C",
               "coefficient": "-0.10",
               "sort_order": 30,
-              "is_default": 0
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V10.4' stroke-width='2.6'/></g><g opacity='.6' stroke-width='1.7'><path d='M13.40 6.00L22.60 6.00M15.70 2.02L20.30 9.98M20.30 2.02L15.70 9.98'/></g></svg>"
             },
             {
               "id": 2824,
-              "heading": "La température de conduite est plus froide d’environ 20 °C (36 °F)",
-              "subheading": null,
+              "heading": "-20 °C",
+              "subheading": "La température de conduite est plus froide d’environ 20 °C",
               "coefficient": "-0.16",
               "sort_order": 40,
-              "is_default": 0
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V13.6' stroke-width='2.6'/></g><g opacity='.6' stroke-width='1.7'><path d='M13.40 6.00L22.60 6.00M15.70 2.02L20.30 9.98M20.30 2.02L15.70 9.98'/></g></svg>"
             },
             {
               "id": 2825,
-              "heading": "La température de conduite est plus froide d’environ 30 °C (54 °F)",
-              "subheading": null,
+              "heading": "-30 °C",
+              "subheading": "La température de conduite est plus froide d’environ 30 °C",
               "coefficient": "-0.20",
               "sort_order": 50,
-              "is_default": 0
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V17.6' stroke-width='2.6'/></g><g opacity='.6' stroke-width='1.7'><path d='M13.40 6.00L22.60 6.00M15.70 2.02L20.30 9.98M20.30 2.02L15.70 9.98'/></g></svg>"
             }
           ]
         }
@@ -1545,7 +1556,7 @@
         {
           "id": 594,
           "type": "selection",
-          "heading": "Y a-t-il une différence de température entre le réglage de la pression et l’environnement de conduite ?",
+          "heading": "Y a-t-il une différence de température entre l’environnement de conduite et le réglage de la pression ?",
           "heading_tag": "Informations sur la température",
           "operation": "add",
           "subheading": null,
@@ -1553,43 +1564,48 @@
           "calculation_items": [
             {
               "id": 2865,
-              "heading": "Non / Je ne sais pas",
-              "subheading": null,
+              "heading": "Non",
+              "subheading": "Non / Je ne sais pas",
               "coefficient": "0.00",
-              "sort_order": 10,
-              "is_default": 0
+              "sort_order": 20,
+              "is_default": 1,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M8.5 9a3.5 3.5 0 1 1 5.2 3c-1.1.7-1.7 1.3-1.7 2.5'/><circle cx='12' cy='18.7' r='1.2' fill='%23000' stroke='none'/></svg>"
             },
             {
               "id": 2866,
-              "heading": "La température de conduite est plus chaude",
-              "subheading": null,
+              "heading": "Plus chaude",
+              "subheading": "La température de conduite est plus chaude",
               "coefficient": "0.00",
-              "sort_order": 20,
-              "is_default": 0
+              "sort_order": 10,
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V6.5' stroke-width='2.6'/></g><g opacity='.55' stroke-width='1.7'><circle cx='18' cy='6' r='3' fill='%23000'/><path d='M18 .6v1.2M18 10.2v1.2M12.6 6h1.2M22.2 6h1.2M14.2 2.2l.9.9M20.9 8.9l.9.9M21.8 2.2l-.9.9M15.1 8.9l-.9.9'/></g></svg>"
             },
             {
               "id": 2867,
-              "heading": "La température de conduite est plus froide d’environ 10 °C (18 °F)",
-              "subheading": null,
+              "heading": "-10 °C",
+              "subheading": "La température de conduite est plus froide d’environ 10 °C",
               "coefficient": "-0.10",
               "sort_order": 30,
-              "is_default": 0
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V10.4' stroke-width='2.6'/></g><g opacity='.6' stroke-width='1.7'><path d='M13.40 6.00L22.60 6.00M15.70 2.02L20.30 9.98M20.30 2.02L15.70 9.98'/></g></svg>"
             },
             {
               "id": 2868,
-              "heading": "La température de conduite est plus froide d’environ 20 °C (36 °F)",
-              "subheading": null,
+              "heading": "-20 °C",
+              "subheading": "La température de conduite est plus froide d’environ 20 °C",
               "coefficient": "-0.16",
               "sort_order": 40,
-              "is_default": 0
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V13.6' stroke-width='2.6'/></g><g opacity='.6' stroke-width='1.7'><path d='M13.40 6.00L22.60 6.00M15.70 2.02L20.30 9.98M20.30 2.02L15.70 9.98'/></g></svg>"
             },
             {
               "id": 2869,
-              "heading": "La température de conduite est plus froide d’environ 30 °C (54 °F)",
-              "subheading": null,
+              "heading": "-30 °C",
+              "subheading": "La température de conduite est plus froide d’environ 30 °C",
               "coefficient": "-0.20",
               "sort_order": 50,
-              "is_default": 0
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V17.6' stroke-width='2.6'/></g><g opacity='.6' stroke-width='1.7'><path d='M13.40 6.00L22.60 6.00M15.70 2.02L20.30 9.98M20.30 2.02L15.70 9.98'/></g></svg>"
             }
           ]
         }
@@ -1923,7 +1939,7 @@
         {
           "id": 629,
           "type": "selection",
-          "heading": "Y a-t-il une différence de température entre le réglage de la pression et l’environnement de conduite ?",
+          "heading": "Y a-t-il une différence de température entre l’environnement de conduite et le réglage de la pression ?",
           "heading_tag": "Informations sur la température",
           "operation": "add",
           "subheading": null,
@@ -1931,43 +1947,48 @@
           "calculation_items": [
             {
               "id": 3040,
-              "heading": "Non / Je ne sais pas",
-              "subheading": null,
+              "heading": "Non",
+              "subheading": "Non / Je ne sais pas",
               "coefficient": "0.00",
-              "sort_order": 10,
-              "is_default": 0
+              "sort_order": 20,
+              "is_default": 1,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M8.5 9a3.5 3.5 0 1 1 5.2 3c-1.1.7-1.7 1.3-1.7 2.5'/><circle cx='12' cy='18.7' r='1.2' fill='%23000' stroke='none'/></svg>"
             },
             {
               "id": 3041,
-              "heading": "La température de conduite est plus chaude",
-              "subheading": null,
+              "heading": "Plus chaude",
+              "subheading": "La température de conduite est plus chaude",
               "coefficient": "0.00",
-              "sort_order": 20,
-              "is_default": 0
+              "sort_order": 10,
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V6.5' stroke-width='2.6'/></g><g opacity='.55' stroke-width='1.7'><circle cx='18' cy='6' r='3' fill='%23000'/><path d='M18 .6v1.2M18 10.2v1.2M12.6 6h1.2M22.2 6h1.2M14.2 2.2l.9.9M20.9 8.9l.9.9M21.8 2.2l-.9.9M15.1 8.9l-.9.9'/></g></svg>"
             },
             {
               "id": 3042,
-              "heading": "La température de conduite est plus froide d’environ 10 °C (18 °F)",
-              "subheading": null,
+              "heading": "-10 °C",
+              "subheading": "La température de conduite est plus froide d’environ 10 °C",
               "coefficient": "-0.10",
               "sort_order": 30,
-              "is_default": 0
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V10.4' stroke-width='2.6'/></g><g opacity='.6' stroke-width='1.7'><path d='M13.40 6.00L22.60 6.00M15.70 2.02L20.30 9.98M20.30 2.02L15.70 9.98'/></g></svg>"
             },
             {
               "id": 3043,
-              "heading": "La température de conduite est plus froide d’environ 20 °C (36 °F)",
-              "subheading": null,
+              "heading": "-20 °C",
+              "subheading": "La température de conduite est plus froide d’environ 20 °C",
               "coefficient": "-0.16",
               "sort_order": 40,
-              "is_default": 0
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V13.6' stroke-width='2.6'/></g><g opacity='.6' stroke-width='1.7'><path d='M13.40 6.00L22.60 6.00M15.70 2.02L20.30 9.98M20.30 2.02L15.70 9.98'/></g></svg>"
             },
             {
               "id": 3044,
-              "heading": "La température de conduite est plus froide d’environ 30 °C (54 °F)",
-              "subheading": null,
+              "heading": "-30 °C",
+              "subheading": "La température de conduite est plus froide d’environ 30 °C",
               "coefficient": "-0.20",
               "sort_order": 50,
-              "is_default": 0
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V17.6' stroke-width='2.6'/></g><g opacity='.6' stroke-width='1.7'><path d='M13.40 6.00L22.60 6.00M15.70 2.02L20.30 9.98M20.30 2.02L15.70 9.98'/></g></svg>"
             }
           ]
         }
@@ -2288,7 +2309,7 @@
         {
           "id": 613,
           "type": "selection",
-          "heading": "Y a-t-il une différence de température entre le réglage de la pression et l’environnement de conduite ?",
+          "heading": "Y a-t-il une différence de température entre l’environnement de conduite et le réglage de la pression ?",
           "heading_tag": "Informations sur la température",
           "operation": "add",
           "subheading": null,
@@ -2296,43 +2317,48 @@
           "calculation_items": [
             {
               "id": 2954,
-              "heading": "Non / Je ne sais pas",
-              "subheading": null,
+              "heading": "Non",
+              "subheading": "Non / Je ne sais pas",
               "coefficient": "0.00",
-              "sort_order": 10,
-              "is_default": 0
+              "sort_order": 20,
+              "is_default": 1,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M8.5 9a3.5 3.5 0 1 1 5.2 3c-1.1.7-1.7 1.3-1.7 2.5'/><circle cx='12' cy='18.7' r='1.2' fill='%23000' stroke='none'/></svg>"
             },
             {
               "id": 2955,
-              "heading": "La température de conduite est plus chaude",
-              "subheading": null,
+              "heading": "Plus chaude",
+              "subheading": "La température de conduite est plus chaude",
               "coefficient": "0.00",
-              "sort_order": 20,
-              "is_default": 0
+              "sort_order": 10,
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V6.5' stroke-width='2.6'/></g><g opacity='.55' stroke-width='1.7'><circle cx='18' cy='6' r='3' fill='%23000'/><path d='M18 .6v1.2M18 10.2v1.2M12.6 6h1.2M22.2 6h1.2M14.2 2.2l.9.9M20.9 8.9l.9.9M21.8 2.2l-.9.9M15.1 8.9l-.9.9'/></g></svg>"
             },
             {
               "id": 2956,
-              "heading": "La température de conduite est plus froide d’environ 10 °C (18 °F)",
-              "subheading": null,
+              "heading": "-10 °C",
+              "subheading": "La température de conduite est plus froide d’environ 10 °C",
               "coefficient": "-0.10",
               "sort_order": 30,
-              "is_default": 0
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V13.6' stroke-width='2.6'/></g><g opacity='.6' stroke-width='1.7'><path d='M13.40 6.00L22.60 6.00M15.70 2.02L20.30 9.98M20.30 2.02L15.70 9.98'/></g></svg>"
             },
             {
               "id": 2957,
-              "heading": "La température de conduite est plus froide d’environ 20 °C (36 °F)",
-              "subheading": null,
+              "heading": "-20 °C",
+              "subheading": "La température de conduite est plus froide d’environ 20 °C",
               "coefficient": "-0.16",
               "sort_order": 40,
-              "is_default": 0
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V13.6' stroke-width='2.6'/></g><g opacity='.6' stroke-width='1.7'><path d='M13.40 6.00L22.60 6.00M15.70 2.02L20.30 9.98M20.30 2.02L15.70 9.98'/></g></svg>"
             },
             {
               "id": 2958,
-              "heading": "La température de conduite est plus froide d’environ 30 °C (54 °F)",
-              "subheading": null,
+              "heading": "-30 °C",
+              "subheading": "La température de conduite est plus froide d’environ 30 °C",
               "coefficient": "-0.20",
               "sort_order": 50,
-              "is_default": 0
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V17.6' stroke-width='2.6'/></g><g opacity='.6' stroke-width='1.7'><path d='M13.40 6.00L22.60 6.00M15.70 2.02L20.30 9.98M20.30 2.02L15.70 9.98'/></g></svg>"
             }
           ]
         }
@@ -2802,7 +2828,7 @@
         {
           "id": 622,
           "type": "selection",
-          "heading": "Y a-t-il une différence de température entre le réglage de la pression et l’environnement de conduite ?",
+          "heading": "Y a-t-il une différence de température entre l’environnement de conduite et le réglage de la pression ?",
           "heading_tag": "Informations sur la température",
           "operation": "add",
           "subheading": null,
@@ -2810,43 +2836,48 @@
           "calculation_items": [
             {
               "id": 3004,
-              "heading": "Non / Je ne sais pas",
-              "subheading": null,
+              "heading": "Non",
+              "subheading": "Non / Je ne sais pas",
               "coefficient": "0.00",
-              "sort_order": 10,
-              "is_default": 0
+              "sort_order": 20,
+              "is_default": 1,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M8.5 9a3.5 3.5 0 1 1 5.2 3c-1.1.7-1.7 1.3-1.7 2.5'/><circle cx='12' cy='18.7' r='1.2' fill='%23000' stroke='none'/></svg>"
             },
             {
               "id": 3005,
-              "heading": "La température de conduite est plus chaude",
-              "subheading": null,
+              "heading": "Plus chaude",
+              "subheading": "La température de conduite est plus chaude",
               "coefficient": "0.00",
-              "sort_order": 20,
-              "is_default": 0
+              "sort_order": 10,
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V6.5' stroke-width='2.6'/></g><g opacity='.55' stroke-width='1.7'><circle cx='18' cy='6' r='3' fill='%23000'/><path d='M18 .6v1.2M18 10.2v1.2M12.6 6h1.2M22.2 6h1.2M14.2 2.2l.9.9M20.9 8.9l.9.9M21.8 2.2l-.9.9M15.1 8.9l-.9.9'/></g></svg>"
             },
             {
               "id": 3006,
-              "heading": "La température de conduite est plus froide d’environ 10 °C (18 °F)",
-              "subheading": null,
+              "heading": "-10 °C",
+              "subheading": "La température de conduite est plus froide d’environ 10 °C",
               "coefficient": "-0.10",
               "sort_order": 30,
-              "is_default": 0
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V10.4' stroke-width='2.6'/></g><g opacity='.6' stroke-width='1.7'><path d='M13.40 6.00L22.60 6.00M15.70 2.02L20.30 9.98M20.30 2.02L15.70 9.98'/></g></svg>"
             },
             {
               "id": 3007,
-              "heading": "La température de conduite est plus froide d’environ 20 °C (36 °F)",
-              "subheading": null,
+              "heading": "-20 °C",
+              "subheading": "La température de conduite est plus froide d’environ 20 °C",
               "coefficient": "-0.16",
               "sort_order": 40,
-              "is_default": 0
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V13.6' stroke-width='2.6'/></g><g opacity='.6' stroke-width='1.7'><path d='M13.40 6.00L22.60 6.00M15.70 2.02L20.30 9.98M20.30 2.02L15.70 9.98'/></g></svg>"
             },
             {
               "id": 3008,
-              "heading": "La température de conduite est plus froide d’environ 30 °C (54 °F)",
-              "subheading": null,
+              "heading": "-30 °C",
+              "subheading": "La température de conduite est plus froide d’environ 30 °C",
               "coefficient": "-0.20",
               "sort_order": 50,
-              "is_default": 0
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V17.6' stroke-width='2.6'/></g><g opacity='.6' stroke-width='1.7'><path d='M13.40 6.00L22.60 6.00M15.70 2.02L20.30 9.98M20.30 2.02L15.70 9.98'/></g></svg>"
             }
           ]
         }
@@ -3280,7 +3311,7 @@
         {
           "id": 639,
           "type": "selection",
-          "heading": "Y a-t-il une différence de température entre le réglage de la pression et l’environnement de conduite ?",
+          "heading": "Y a-t-il une différence de température entre l’environnement de conduite et le réglage de la pression ?",
           "heading_tag": "Informations sur la température",
           "operation": "add",
           "subheading": null,
@@ -3288,43 +3319,48 @@
           "calculation_items": [
             {
               "id": 3084,
-              "heading": "Non / Je ne sais pas",
-              "subheading": null,
+              "heading": "Non",
+              "subheading": "Non / Je ne sais pas",
               "coefficient": "0.00",
-              "sort_order": 10,
-              "is_default": 0
+              "sort_order": 20,
+              "is_default": 1,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><path d='M8.5 9a3.5 3.5 0 1 1 5.2 3c-1.1.7-1.7 1.3-1.7 2.5'/><circle cx='12' cy='18.7' r='1.2' fill='%23000' stroke='none'/></svg>"
             },
             {
               "id": 3085,
-              "heading": "La température de conduite est plus chaude",
-              "subheading": null,
+              "heading": "Plus chaude",
+              "subheading": "La température de conduite est plus chaude",
               "coefficient": "0.00",
-              "sort_order": 20,
-              "is_default": 0
+              "sort_order": 10,
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V6.5' stroke-width='2.6'/></g><g opacity='.55' stroke-width='1.7'><circle cx='18' cy='6' r='3' fill='%23000'/><path d='M18 .6v1.2M18 10.2v1.2M12.6 6h1.2M22.2 6h1.2M14.2 2.2l.9.9M20.9 8.9l.9.9M21.8 2.2l-.9.9M15.1 8.9l-.9.9'/></g></svg>"
             },
             {
               "id": 3086,
-              "heading": "La température de conduite est plus froide d’environ 10 °C (18 °F)",
-              "subheading": null,
+              "heading": "-10 °C",
+              "subheading": "La température de conduite est plus froide d’environ 10 °C",
               "coefficient": "-0.10",
               "sort_order": 30,
-              "is_default": 0
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V10.4' stroke-width='2.6'/></g><g opacity='.6' stroke-width='1.7'><path d='M13.40 6.00L22.60 6.00M15.70 2.02L20.30 9.98M20.30 2.02L15.70 9.98'/></g></svg>"
             },
             {
               "id": 3087,
-              "heading": "La température de conduite est plus froide d’environ 20 °C (36 °F)",
-              "subheading": null,
+              "heading": "-20 °C",
+              "subheading": "La température de conduite est plus froide d’environ 20 °C",
               "coefficient": "-0.16",
               "sort_order": 40,
-              "is_default": 0
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V13.6' stroke-width='2.6'/></g><g opacity='.6' stroke-width='1.7'><path d='M13.40 6.00L22.60 6.00M15.70 2.02L20.30 9.98M20.30 2.02L15.70 9.98'/></g></svg>"
             },
             {
               "id": 3088,
-              "heading": "La température de conduite est plus froide d’environ 30 °C (54 °F)",
-              "subheading": null,
+              "heading": "-30 °C",
+              "subheading": "La température de conduite est plus froide d’environ 30 °C",
               "coefficient": "-0.20",
               "sort_order": 50,
-              "is_default": 0
+              "is_default": 0,
+			  "image": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'><g transform='translate(-3.5 0)'><path d='M9.5 13.2V4.8a2.5 2.5 0 0 1 5 0v8.4a5 5 0 1 1-5 0z' stroke-width='1.7'/><circle cx='12' cy='17.6' r='2.4' fill='%23000' stroke='none'/><path d='M12 17.6V17.6' stroke-width='2.6'/></g><g opacity='.6' stroke-width='1.7'><path d='M13.40 6.00L22.60 6.00M15.70 2.02L20.30 9.98M20.30 2.02L15.70 9.98'/></g></svg>"
             }
           ]
         }
