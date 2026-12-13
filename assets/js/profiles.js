@@ -83,7 +83,8 @@ function openLoad() {
     pick.addEventListener("click", () => {
       applyProfile(all[n]);
       currentProfile = n; update(); closeDlg($("load-dialog"));
-    });
+	  if (matchMedia("(max-width: 820px)").matches) $("result").scrollIntoView({ behavior: "smooth", block: "start" }); // Bas de page
+	});
     const del = el("button", { type: "button", className: "profile-del", title: "Supprimer" });
     del.innerHTML = TRASH;
     del.setAttribute("aria-label", "Supprimer le profil " + n);
