@@ -1,6 +1,5 @@
 "use strict";
-/* Liste à fenêtre de choix, pour les questions dont les options ont un sous-titre (subheading).
-   Les autres questions gardent le <select> natif (liste d'Android). */
+/* Liste de choix : un bouton qui ouvre une fenêtre avec les options (et leur sous-titre, s'il existe). */
 
 const CHEVRON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>';
 const CHECK = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z"/></svg>';

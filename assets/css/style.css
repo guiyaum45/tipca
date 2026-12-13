@@ -39,11 +39,6 @@ body {
   padding-left: max(16px, env(safe-area-inset-left, 0px));
   padding-right: max(16px, env(safe-area-inset-right, 0px));
 }
-select {
-  -webkit-appearance: none; appearance: none; width: 100%; height: 52px; padding: 0 44px 0 14px;
-  font: 500 15px var(--font-body); color: var(--fg); border: 1px solid var(--line); border-radius: 12px;
-  background: var(--surface) url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%238a9892' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'><path d='M6 9l6 6 6-6'/></svg>") no-repeat right 14px center / 20px;
-}
 .hint { color: var(--muted); font-size: 13px; margin: 0; }
 .disclaimer { font-size: 13px; color: var(--muted); margin: 0; }
 #copyright { white-space: pre-line; text-align: center; } /* respecte les sauts de ligne du fichier */
@@ -66,7 +61,7 @@ legend { padding: 0 0 10px; font: 600 12px/1 var(--font-body); letter-spacing: .
 .field label { font-weight: 500; }
 .toolbar { display: flex; gap: 10px; }
 
-/* Choix d'une option avec sous-titres : bouton (comme une liste) qui ouvre une fenêtre */
+/* Liste de choix : bouton qui ouvre une fenêtre */
 .pickbtn { width: 100%; height: 52px; display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 0 14px; font: 500 15px var(--font-body); text-align: left; color: var(--fg); background: var(--surface); border: 1px solid var(--line); border-radius: 12px; cursor: pointer; }
 .pickbtn span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .pickbtn svg { width: 20px; height: 20px; flex: none; fill: none; stroke: var(--muted); stroke-width: 2.2; stroke-linecap: round; stroke-linejoin: round; }
@@ -99,11 +94,12 @@ legend { padding: 0 0 10px; font: 600 12px/1 var(--font-body); letter-spacing: .
 .ticks i { position: absolute; top: 50%; left: var(--x); width: 3px; height: 3px; border-radius: 50%; transform: translate(-50%, -50%); background: var(--tick); }
 .ticks.on { clip-path: inset(-5px calc(100% * (1 - var(--p))) -5px -5px); }
 .ticks.on i { background: var(--tick-on); }
-.slider input[type="range"] { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; background: transparent; -webkit-appearance: none; appearance: none; cursor: pointer; }
+/* Seule la pastille réagit au toucher : un geste sur le rail fait défiler la page sans changer la valeur. */
+.slider input[type="range"] { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; background: transparent; -webkit-appearance: none; appearance: none; pointer-events: none; touch-action: pan-y; }
 .slider input[type="range"]::-webkit-slider-runnable-track { height: var(--thumb); background: transparent; }
 .slider input[type="range"]::-moz-range-track { height: var(--thumb); background: transparent; }
-.slider input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: var(--thumb); height: var(--thumb); border: 0; border-radius: 50%; background: var(--accent); transition: transform .12s; }
-.slider input[type="range"]::-moz-range-thumb { width: var(--thumb); height: var(--thumb); border: 0; border-radius: 50%; background: var(--accent); transition: transform .12s; }
+.slider input[type="range"]::-webkit-slider-thumb { -webkit-appearance: none; width: var(--thumb); height: var(--thumb); border: 0; border-radius: 50%; background: var(--accent); transition: transform .12s; pointer-events: auto; cursor: grab; }
+.slider input[type="range"]::-moz-range-thumb { width: var(--thumb); height: var(--thumb); border: 0; border-radius: 50%; background: var(--accent); transition: transform .12s; pointer-events: auto; cursor: grab; }
 .slider input[type="range"]:focus-visible { outline: none; }
 .slider input[type="range"]:focus-visible::-webkit-slider-thumb { transform: scale(1.15); }
 .slider input[type="range"]:focus-visible::-moz-range-thumb { transform: scale(1.15); }

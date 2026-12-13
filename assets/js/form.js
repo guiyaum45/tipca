@@ -1,5 +1,5 @@
 "use strict";
-/* Formulaire : tuiles de discipline, puis un champ par question (slider, toggle ou liste). */
+/* Formulaire : tuiles de discipline, puis un champ par question (slider, toggle ou fenêtre de choix). */
 
 const disciplineBox = $("discipline");
 const fmtMm = (v) => v + " mm";
@@ -35,15 +35,8 @@ function buildForm() {
         grp.append(el("label", {}, r, el("span", {}, ico, it.heading.trim())));
       });
       field.append(grp, el("p", { className: "hint", id: id + "s" })); // sous-titre de l'option choisie
-    } else if (s.calculation_items.some((it) => it.subheading)) { // options avec sous-titres : fenêtre de choix
-      field.append(makePicker(s, si, id), el("p", { className: "hint", id: id + "s" }));
-    } else {
-      const sel = el("select", { id });
-      sel.append(el("option", { value: "", textContent: "" }));
-      sortedItems(s).forEach((it) => sel.append(el("option", { value: it.i, textContent: it.heading.trim() })));
-      sel.value = values[si];
-      sel.addEventListener("input", () => { values[si] = sel.value; update(); });
-      field.append(sel, el("p", { className: "hint", id: id + "s" }));
+    } else { // toutes les autres questions : bouton + fenêtre de choix (picker.js)
+      field.append(makePicker(s, si, id), el("p", { className: "hint", id: id + "s" })); // + sous-titre de l'option choisie
     }
     card.append(field);
   });
