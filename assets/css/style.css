@@ -141,6 +141,7 @@ tr.total td { border-bottom: 0; font-weight: 600; }
 .icon-btn svg, .save-btn svg, .profile-del svg { width: 22px; height: 22px; fill: currentColor; }
 .save-btn { width: 100%; min-height: 46px; display: flex; align-items: center; justify-content: center; gap: 8px; font: 600 15px var(--font-body); color: var(--accent); background: transparent; border: 1.5px solid var(--accent); border-radius: 12px; cursor: pointer; }
 .sheet-actions { display: flex; justify-content: flex-end; align-items: center; gap: 12px; }
+.save-btn.inline { width: auto; padding: 0 22px; }
 
 /* 10. Fenêtres : réglages, enregistrer, charger */
 .overlay { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; padding: 16px; background: rgba(8, 14, 11, .55); }
