@@ -1,6 +1,6 @@
 {
   "name": "Tire Pressure Calculator",
-  "short_name": "Tipca",
+  "short_name": "TiPCa",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
