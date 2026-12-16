@@ -4,17 +4,19 @@ const ASSETS = [
   "./", 
   "./index.html", 
   "./manifest.json",
-  "./assets/css/style.css",
   "./assets/content/copyright.md",
+  "./assets/css/style.css",
   "./assets/data/tyre_pressure.json",
+  "./assets/images/favicon-256.png",
   "./assets/js/app.js",
   "./assets/js/calc.js",
   "./assets/js/core.js",
   "./assets/js/form.js",
+  "./assets/js/picker.js",
   "./assets/js/profiles.js",
+  "./assets/js/result.js",
   "./assets/js/settings.js",
-  "./assets/js/slider.js",
-  "./assets/js/result.js"
+  "./assets/js/slider.js"
 ];
 self.addEventListener('install', event => {
   self.skipWaiting(); // n'attend pas la fermeture de l'appli
