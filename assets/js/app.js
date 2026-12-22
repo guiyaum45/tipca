@@ -6,7 +6,7 @@ fetch(DATA_URL)
   .then((root) => {
     $("discipline-label").textContent = root.heading;
     $("disclaimer").textContent = root.disclaimer || "";
-    if (!(root.calculation === true || String(root.calculation).toLowerCase() === "true")) $("calc").remove(); // bloc non généré
+    if (root.calculation === true || String(root.calculation).toLowerCase() === "true") $("calc").hidden = false;
     DATA = root.calculations.sort(bySort);
     DATA.forEach((d) => {
       d.calculation_steps.sort(bySort);
@@ -19,7 +19,7 @@ fetch(DATA_URL)
   })
   .catch((e) => {
     console.error(e);
-    $("result").textContent = "Impossible de charger tyre_pressure.json: " + e.message;
+    document.body.append(el("div", { className: "fallback" }, el("img", { src: ICON_URL, alt: "" })));
   });
 
 /* Texte en bas des réglages (copyright.md), affiché tel quel, sauts de ligne conservés. */

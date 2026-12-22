@@ -37,9 +37,9 @@ function calcTable(rows, rear, front, max, drop) {
 }
 
 function update() {
-  $("profile-label").textContent = currentProfile || "Aucun profil";
+  $("profile-label").textContent = currentProfile || "—";
   const res = $("result"); res.replaceChildren();
-  const calc = $("calc-body"); // absent si "calculation" n'est pas vrai dans le JSON
+  const calc = $("calc").hidden ? null : $("calc-body");
   if (calc) calc.replaceChildren();
   if (!disc) { res.append(tiresBlock(null, null, 1)); return; }
 

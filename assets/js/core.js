@@ -4,6 +4,7 @@
 const BAR_TO_PSI = 14.5038;
 const DATA_URL = "./assets/data/tyre_pressure.json";
 const COPYRIGHT_URL = "./assets/content/copyright.md";
+const ICON_URL = "./assets/images/favicon-256.png";
 const SETTINGS_KEY = "tipca-settings";
 const PROFILES_KEY = "tipca-profiles";
 

@@ -43,6 +43,10 @@ body {
 .disclaimer { font-size: 13px; color: var(--muted); margin: 0; }
 #copyright { white-space: pre-line; text-align: center; } /* respecte les sauts de ligne du fichier */
 
+/* Données introuvables : l'icône seule, au centre de la page */
+.fallback { position: fixed; inset: 0; z-index: 30; display: grid; place-items: center; background: var(--bg); }
+.fallback img { width: 128px; height: 128px; }
+
 /* 3. Mise en page : formulaire à gauche, résultat collant à droite ; sous le formulaire sur téléphone */
 .wrap { max-width: 1080px; margin: 0 auto; }
 .layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 420px); gap: 24px; align-items: start; }
