@@ -83,7 +83,7 @@ legend { padding: 0 0 10px; font: 600 12px/1 var(--font-body); letter-spacing: .
 .seg span { display: flex; align-items: center; justify-content: center; gap: 7px; height: 100%; min-height: 44px; padding: 8px 6px; border-radius: 6px; font-weight: 500; line-height: 1.2; text-align: left; color: var(--muted); }
 .seg input:checked + span { background: var(--accent); color: var(--accent-fg); }
 .seg svg { width: 20px; height: 20px; flex: none; }
-.seg.tiles { grid-auto-flow: row; grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.seg.tiles { grid-auto-flow: row; grid-template-columns: repeat(var(--cols, 4), minmax(0, 1fr)); }
 .seg.tiles span, .seg.stack span { flex-direction: column; justify-content: flex-start; gap: 6px; min-height: 70px; padding: 10px 2px; font-size: 13px; text-align: center; }
 .ico { width: 24px; height: 24px; flex: none; background: currentColor; -webkit-mask: var(--img) center / contain no-repeat; mask: var(--img) center / contain no-repeat; }
 .seg.stack.large .ico { width: 34px; height: 34px; }
@@ -145,7 +145,7 @@ tr.total td { border-bottom: 0; font-weight: 600; }
 .icon-btn svg, .save-btn svg, .profile-del svg { width: 22px; height: 22px; fill: currentColor; }
 .save-btn { width: 100%; min-height: 46px; display: flex; align-items: center; justify-content: center; gap: 8px; font: 600 15px var(--font-body); color: var(--accent); background: transparent; border: 1.5px solid var(--accent); border-radius: 12px; cursor: pointer; }
 .sheet-actions { display: flex; justify-content: flex-end; align-items: center; gap: 12px; }
-.save-btn.inline { width: auto; padding: 0 22px; }
+.save-btn.inline { width: auto; padding: 0 22px; } /* bouton à la largeur de son contenu */
 
 /* 10. Fenêtres : réglages, enregistrer, charger */
 .overlay { position: fixed; inset: 0; z-index: 20; display: grid; place-items: center; padding: 16px; background: rgba(8, 14, 11, .55); }
@@ -157,6 +157,11 @@ tr.total td { border-bottom: 0; font-weight: 600; }
 .setting-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
 .setting-row label, .setting-label { font-weight: 500; }
 .setting output { font: 600 16px var(--font-display); font-variant-numeric: tabular-nums; }
+/* Réglages > Disciplines : icônes seules, nom en infobulle (survol ou focus) */
+.seg.icons span { min-height: 46px; padding: 8px 0; }
+.seg.icons .ico { width: 24px; height: 24px; }
+.seg.icons label::after { content: attr(data-tip); position: absolute; bottom: calc(100% + 8px); left: 50%; z-index: 3; transform: translateX(-50%); padding: 4px 9px; border: 1px solid var(--line); border-radius: 6px; background: var(--surface); color: var(--fg); box-shadow: 0 4px 14px rgba(0, 0, 0, .18); font: 500 12px var(--font-body); white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .12s; }
+.seg.icons label:hover::after, .seg.icons label:has(:focus-visible)::after { opacity: 1; }
 .setting input[type="range"] { width: 100%; min-height: 32px; accent-color: var(--accent); }
 .text-input { width: 100%; min-height: 44px; padding: 8px 12px; font: 500 16px var(--font-body); color: var(--fg); background: var(--bg); border: 1px solid var(--line); border-radius: 8px; }
 .profiles { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; max-height: 50vh; overflow: auto; }

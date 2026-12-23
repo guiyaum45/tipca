@@ -21,8 +21,8 @@ function snapshot() {
 function applyProfile(p) {
   const d = DATA.find((x) => x.id === p.discipline);
   if (!d) return false;
-  disciplineBox.querySelector(`input[value="${d.id}"]`).checked = true;
   disc = d; values = initValues(d);
+  renderDisciplines(); // réaffiche la tuile si la discipline est masquée dans les réglages
   d.calculation_steps.forEach((s, si) => {
     const v = p.steps && p.steps[s.id];
     if (v === undefined) return;

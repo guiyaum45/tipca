@@ -42,6 +42,26 @@ function buildForm() {
   });
 }
 
+/* Tuiles de discipline : seulement celles cochées dans les réglages (+ la discipline en cours). */
+const isShown = (d) => !settings.disciplines || settings.disciplines.includes(String(d.id));
+function renderDisciplines() {
+  const list = DATA.filter((d) => d === disc || isShown(d));
+  disciplineBox.replaceChildren();
+  disciplineBox.style.setProperty("--cols", Math.min(list.length, 4) || 1);
+  list.forEach((d) => {
+    const r = el("input", { type: "radio", name: "discipline", value: d.id, checked: d === disc });
+    r.addEventListener("change", () => setDiscipline(r.value));
+    const ico = el("i", { className: "ico" }); ico.style.setProperty("--img", `url("${d.image}")`);
+    disciplineBox.append(el("label", {}, r, el("span", {}, ico, d.name)));
+  });
+}
+/* À appeler au démarrage et quand la sélection change : masque, ou sélectionne d'office s'il n'en reste qu'une. */
+function refreshDisciplines() {
+  const list = DATA.filter(isShown);
+  if (disc && !isShown(disc)) setDiscipline(list.length === 1 ? list[0].id : "");
+  else if (!disc && list.length === 1) setDiscipline(list[0].id);
+  renderDisciplines();
+}
 function setDiscipline(id) {
   currentProfile = ""; // changer de discipline : le profil chargé n'est plus utilisé
   disc = DATA.find((d) => String(d.id) === String(id)) || null;
