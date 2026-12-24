@@ -19,9 +19,11 @@ function saveButton() {
   return b;
 }
 
-function calcTable(rows, rear, front, max, drop) {
+function calcTable(c, rear, front, max, drop) {
+  const { rows, split, frontRows } = c;
   const table = el("table");
-  table.innerHTML = "<thead><tr><th>Etape</th><th>Réponse</th><th class=num>Coef.</th><th class=num>Courant</th></tr></thead>";
+  const HEAD = "<th>Etape</th><th>Valeur</th><th class=num>Coef.</th><th class=num>Résultat</th>";
+  table.innerHTML = "<thead><tr>" + HEAD + "</tr></thead>";
   const tb = el("tbody");
   const add = (a, b, c, d, cls = "") => {
     const tr = el("tr", { className: cls });
@@ -29,8 +31,16 @@ function calcTable(rows, rear, front, max, drop) {
     tb.append(tr);
   };
   add("Pression max.", disc.name, "", max.toFixed(4));
-  rows.forEach((r) => add(r.step.heading.replace(/\?$/, ""), r.shown, fmtCoef(r.step, coef(r.item)), r.after.toFixed(4)));
-  add("Pneu arrière", "result", "", rear.toFixed(2) + " bar", "total");
+  const list = (rs) => rs.forEach((r) => add(r.step.heading.replace(/\?$/, ""), r.shown, fmtCoef(r.step, coef(r.item)), r.after.toFixed(4)));
+  list(rows);
+  add("Pneu arrière", "", "", rear.toFixed(2) + " bar", "total");
+  if (split) { // taille avant ≠ arrière : second calcul pour l'avant
+    const h = el("tr");
+    h.innerHTML = HEAD;
+    tb.append(h); // second tableau : lignes d'en-tête répétées
+    add("Pression max.", disc.name, "", max.toFixed(4));
+    list(frontRows.filter((r) => r.step.type === "ruler"));
+  }
   add("Pneu avant", `× (1 − ${drop.toFixed(2)})`, "", front.toFixed(2) + " bar", "total");
   table.append(tb);
   return el("div", { className: "table-scroll" }, table);
@@ -39,11 +49,11 @@ function calcTable(rows, rear, front, max, drop) {
 function update() {
   $("profile-label").textContent = currentProfile || "—";
   const res = $("result"); res.replaceChildren();
-  const calc = $("calc").hidden ? null : $("calc-body");
+  const calc = $("calc").hidden ? null : $("calc-body"); // tableau construit seulement si le bloc est affiché
   if (calc) calc.replaceChildren();
   if (!disc) { res.append(tiresBlock(null, null, 1)); return; }
 
-  const { rows, x, complete } = compute();
+  const comp = compute(), { rows, x, complete } = comp;
   const max = parseFloat(disc.max_pressure), drop = parseFloat(disc.pressure_drop);
   rows.forEach((r, si) => { // sous-titre de l'option choisie
     const sub = $("f" + si + "s");
@@ -51,14 +61,14 @@ function update() {
   });
   if (!complete) { res.append(tiresBlock(null, null, max)); return; }
 
-  const rear = x, front = x * (1 - drop);
+  const rear = x, front = comp.xFront * (1 - drop);
   res.append(tiresBlock(front, rear, max));
-  if (rear * BAR_TO_PSI > 72)
+  if (Math.max(rear, front) * BAR_TO_PSI > 72)
     res.append(el("p", { className: "note", textContent: "Au dessus de 72 psi / 5.0 bar: ne pas utiliser des jantes hookless." }));
   res.append(saveButton());
   if (!calc) return;
   calc.append(
-    el("p", { className: "formula", textContent: `Démarrage du maximum ${disc.name}, puis application de chaque réponse dans l'ordre. Arrière = résultat. Avant = résultat × (1 − ${drop.toFixed(2)}). 1 bar = ${BAR_TO_PSI} psi.` }),
-    calcTable(rows, rear, front, max, drop)
+    el("p", { className: "formula", textContent: `Démarrage au maximum de pression, puis application de chaque réponse dans l'ordre. 1 bar = ${BAR_TO_PSI} psi.` }),
+    calcTable(comp, rear, front, max, drop)
   );
 }

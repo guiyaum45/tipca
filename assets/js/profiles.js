@@ -9,13 +9,14 @@ const readProfiles = () => {
 const writeProfiles = (p) => { try { localStorage.setItem(PROFILES_KEY, JSON.stringify(p)); return true; } catch (e) { return false; } };
 
 function snapshot() {
-  const steps = {};
+  const steps = {}, rear = {}; // rear : taille arrière, seulement si « avant ≠ arrière » est activé
   disc.calculation_steps.forEach((s, si) => {
     const v = values[si];
+    if (s.type === "ruler" && values["d" + si]) rear[s.id] = +values["r" + si];
     if (isSlider(s)) steps[s.id] = +v;
     else { const it = v === "" ? null : s.calculation_items[+v]; steps[s.id] = it ? it.id : null; }
   });
-  return { discipline: disc.id, steps };
+  return Object.keys(rear).length ? { discipline: disc.id, steps, rear } : { discipline: disc.id, steps };
 }
 
 function applyProfile(p) {
@@ -29,6 +30,11 @@ function applyProfile(p) {
     if (isSlider(s)) {
       const [lo, hi] = sliderRange(s);
       if (Number.isFinite(+v)) values[si] = Math.min(hi, Math.max(lo, Math.round(+v)));
+      const r = p.rear && p.rear[s.id];
+      if (s.type === "ruler") {
+        values["d" + si] = Number.isFinite(+r) && r !== null && r !== undefined;
+        values["r" + si] = values["d" + si] ? Math.min(hi, Math.max(lo, Math.round(+r))) : values[si];
+      }
     } else {
       const k = v === null ? -1 : s.calculation_items.findIndex((it) => it.id === v);
       values[si] = k < 0 ? "" : String(k);

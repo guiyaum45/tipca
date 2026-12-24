@@ -6,7 +6,6 @@ fetch(DATA_URL)
   .then((root) => {
     $("discipline-label").textContent = root.heading;
     $("disclaimer").textContent = root.disclaimer || "";
-    if (root.calculation === true || String(root.calculation).toLowerCase() === "true") $("calc").hidden = false; // bloc « Calculation » affiché seulement si calculation = true
     DATA = root.calculations.sort(bySort);
     DATA.forEach((d) => d.calculation_steps.sort(bySort));
     buildDisciplineSettings();
@@ -31,6 +30,16 @@ fetch(COPYRIGHT_URL)
     $("copyright").textContent = t; $("copyright").hidden = false;
   })
   .catch(() => {});
+
+/* 7 appuis rapides sur le résultat : affiche « Détails » (jusqu'au prochain rechargement de la page). */
+let taps = 0, tapTimer;
+$("result").addEventListener("click", (e) => {
+    if (!$("calc").hidden || e.target.closest("button")) return; // déjà affiché, ou clic sur un bouton du bloc
+    clearTimeout(tapTimer); tapTimer = setTimeout(() => { taps = 0; }, 800); // 0,8 s max entre deux appuis
+    if (++taps < 7) return;
+    $("calc").hidden = false;
+    update(); // le tableau n'est construit que lorsque le bloc est visible
+});
 
 /* Échap ferme la fenêtre ouverte (les réglages reviennent à l'état enregistré). */
 document.addEventListener("keydown", (e) => {

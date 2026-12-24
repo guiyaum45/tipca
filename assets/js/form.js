@@ -21,10 +21,25 @@ function buildForm() {
 
     if (isSlider(s)) {
       const [min, max] = sliderRange(s);
-      field.append(makeSlider({
-        id, min, max, value: values[si], format: s.type === "ruler" ? fmtMm : fmtKg,
-        onChange: (v) => { values[si] = v; update(); }
-      }));
+      const ruler = s.type === "ruler"; // taille de pneu : option avant ≠ arrière (values["r"+si], values["d"+si])
+      const slider = makeSlider({
+        id, min, max, value: values[si], format: ruler ? fmtMm : fmtKg,
+        onChange: (v) => { values[si] = v; update(); },
+        rear: ruler ? { value: values["r" + si], onChange: (v) => { values["r" + si] = v; update(); } } : null
+      });
+      slider.classList.add(ruler ? "no-fill" : "no-ticks"); // pneu : sans coloration ; poids : sans marques
+      field.append(slider);
+      if (ruler) {
+        const sw = el("input", { type: "checkbox", checked: !!values["d" + si] });
+        sw.setAttribute("role", "switch");
+        sw.addEventListener("change", () => {
+          values["d" + si] = sw.checked;
+          if (sw.checked) values["r" + si] = values[si]; // les deux curseurs partent de la même taille
+          slider.setDual(sw.checked, values["r" + si]); update();
+        });
+        field.append(el("label", { className: "switch-row" }, el("span", { className: "switch" }, sw, el("i")), el("span", { textContent: "Tailles différentes avant / arrière" })));
+        if (values["d" + si]) slider.setDual(true, values["r" + si]);
+      }
     } else if (isToggle(s)) {
       const grp = el("div", { className: "seg stack" + (s.calculation_items.length > 4 ? " large" : ""), id, role: "radiogroup" });
       grp.setAttribute("aria-labelledby", id + "l");

@@ -44,19 +44,23 @@ function initValues(d) {
   d.calculation_steps.forEach((s, si) => {
     const k = s.calculation_items.findIndex((it) => Number(it.is_default) === 1);
     if (s.type === "gauge") v[si] = settings.weight;
-    else if (s.type === "ruler") v[si] = k < 0 ? sliderRange(s)[0] : parseFloat(s.calculation_items[k].heading);
+    else if (s.type === "ruler") {
+      v[si] = k < 0 ? sliderRange(s)[0] : parseFloat(s.calculation_items[k].heading);
+      v["r" + si] = v[si]; v["d" + si] = false; // taille arrière, et option « avant ≠ arrière »
+    }
     else if (isToggle(s)) v[si] = k < 0 ? "" : String(k);
     else v[si] = "";
   });
   return v;
 }
 
-/* Applique chaque réponse dans l'ordre. complete = toutes les questions ont une réponse. */
-function compute() {
+/* Applique chaque réponse dans l'ordre (rear = taille de pneu arrière à la place de l'avant). */
+function pass(rear) {
   const rows = [];
   let x = parseFloat(disc.max_pressure), complete = true;
   disc.calculation_steps.forEach((s, si) => {
-    const v = values[si];
+    let v = values[si];
+    if (rear && s.type === "ruler" && values["d" + si]) v = values["r" + si];
     let item = null, shown = "";
     if (isSlider(s)) {
       const m = matchItem(s, +v);
@@ -68,4 +72,12 @@ function compute() {
     rows.push({ step: s, item, shown, after: x });
   });
   return { rows, x, complete };
+}
+
+/* Un seul calcul, sauf si l'avant et l'arrière n'ont pas la même taille : alors deux (arrière, puis avant). */
+function compute() {
+  const split = disc.calculation_steps.some((s, si) => s.type === "ruler" && values["d" + si] && +values["r" + si] !== +values[si]);
+  const rear = pass(true);
+  const front = split ? pass(false) : rear;
+  return { rows: rear.rows, x: rear.x, complete: rear.complete, split, frontRows: front.rows, xFront: front.x };
 }

@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.04] - 2026-12-24
+
+### Added
+- Ajouter du `switch` permettant d'indiquer si le pneu arrière et avant ont des sections différentes. Il y a deux curseurs sur le `slider` pour choisir les deux sections si actif.
+
+### Changed
+- Le **Détails** du calcul a une `backdoor` avec 7 click sur la section des résultats.
+
 ## [1.03] - 2026-12-23
 
 ### Added

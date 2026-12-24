@@ -1,5 +1,5 @@
 const PREFIX = "tipca-";
-const VERSION = "1.03"
+const VERSION = "1.04"
 const CACHE = PREFIX + VERSION;
 const ASSETS = [
   "./", 

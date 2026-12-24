@@ -2,7 +2,6 @@
   "type": "selection",
   "heading": "Choisissez votre discipline cycliste",
   "heading_tag": null,
-  "calculation" : "false",
   "calculations": [
     {
       "id": 74,
