@@ -1,5 +1,5 @@
 const PREFIX = "tipca-";
-const VERSION = "1.04"
+const VERSION = "1.05"
 const CACHE = PREFIX + VERSION;
 const ASSETS = [
   "./", 
@@ -8,7 +8,13 @@ const ASSETS = [
   "./assets/content/copyright.md",
   "./assets/css/style.css",
   "./assets/data/tyre_pressure.json",
+  "./assets/images/favicon.svg",
+  "./assets/images/favicon.ico",
   "./assets/images/favicon-256.png",
+  "./assets/images/icon-192.png",
+  "./assets/images/icon-512.png",
+  "./assets/images/icon-maskable-512.png",
+  "./assets/images/apple-touch-icon.png",
   "./assets/js/app.js",
   "./assets/js/calc.js",
   "./assets/js/core.js",

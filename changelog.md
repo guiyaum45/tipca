@@ -1,5 +1,10 @@
 # Changelog
 
+## [1.05] - 2026-12-31
+
+### Changed
+- Modification du logo.
+
 ## [1.04] - 2026-12-24
 
 ### Added
